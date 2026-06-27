@@ -1,26 +1,21 @@
-# pyrefly: ignore [missing-import]
-from flask import Flask, render_template
-from datetime import datetime
+from flask import Flask, render_template, jsonify
 import psutil
 
 app = Flask(__name__)
 
-
 @app.route("/")
-def home(current_time = datetime.now().strftime("%H:%M:%S")):
+def home():
+    return render_template("index.html")
 
-    cpu = psutil.cpu_percent(interval=1)
-    memory = psutil.virtual_memory().percent
-    disk = psutil.disk_usage("C:\\").percent
+@app.route("/api/system-health")
+def system_health():
+    data = {
+        "cpu": psutil.cpu_percent(interval=1),
+        "memory": psutil.virtual_memory().percent,
+        "disk": psutil.disk_usage("/").percent
+    }
 
-    return render_template(
-    "index.html",
-    cpu=cpu,
-    memory=memory,
-    disk=disk,
-    time=current_time
-    )
-
+    return jsonify(data)
 
 if __name__ == "__main__":
     app.run(debug=True)

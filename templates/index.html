@@ -1,36 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>System Health Monitor</title>
-    <meta http-equiv="refresh" content="5">
 
     <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
 
 <body>
 
-    <div class="container">
+<div class="container">
 
-        <h1>🖥️ System Health Monitor</h1>
-        <p>Last Updated: {{ time }}</p>
+    <h1>🖥️ System Health Monitor</h1>
 
-        <div class="card">
-            <h2>CPU</h2>
-            <p>{{ cpu }}%</p>
-        </div>
+    <div class="card">
+        <h2>CPU Usage</h2>
 
-        <div class="card">
-            <h2>Memory</h2>
-            <p>{{ memory }}%</p>
-        </div>
+        <progress id="cpuBar" max="100" value="0"></progress>
 
-        <div class="card">
-            <h2>Disk</h2>
-            <p>{{ disk }}%</p>
-        </div>
-
+        <p id="cpu">Loading...</p>
     </div>
+
+    <div class="card">
+        <h2>Memory Usage</h2>
+
+        <progress id="memoryBar" max="100" value="0"></progress>
+
+        <p id="memory">Loading...</p>
+    </div>
+
+    <div class="card">
+        <h2>Disk Usage</h2>
+
+        <progress id="diskBar" max="100" value="0"></progress>
+
+        <p id="disk">Loading...</p>
+    </div>
+
+    <h3 id="time"></h3>
+
+</div>
+
+<script>
+
+async function loadData(){
+
+    const response = await fetch("/api/system-health");
+
+    const data = await response.json();
+
+    document.getElementById("cpu").innerHTML = data.cpu + "%";
+    document.getElementById("memory").innerHTML = data.memory + "%";
+    document.getElementById("disk").innerHTML = data.disk + "%";
+
+    document.getElementById("cpuBar").value = data.cpu;
+    document.getElementById("memoryBar").value = data.memory;
+    document.getElementById("diskBar").value = data.disk;
+
+    document.getElementById("time").innerHTML =
+    "Last Updated : " + new Date().toLocaleTimeString();
+
+}
+
+loadData();
+
+setInterval(loadData,3000);
+
+</script>
 
 </body>
 
