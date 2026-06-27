@@ -1,74 +1,63 @@
 <!DOCTYPE html>
-<html lang="en">
+
+<html>
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>System Health Monitor</title>
 
-    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<title>System Health Monitor</title>
+
+<link rel="stylesheet"
+href="{{ url_for('static',filename='style.css') }}">
+
 </head>
 
 <body>
 
 <div class="container">
 
-    <h1>🖥️ System Health Monitor</h1>
+<h1>🖥️ System Health Monitor</h1>
 
-    <div class="card">
-        <h2>CPU Usage</h2>
+<div id="alertBox"></div>
 
-        <progress id="cpuBar" max="100" value="0"></progress>
+<div class="card">
 
-        <p id="cpu">Loading...</p>
-    </div>
+<h2>CPU Usage</h2>
 
-    <div class="card">
-        <h2>Memory Usage</h2>
+<progress id="cpuBar" max="100" value="0"></progress>
 
-        <progress id="memoryBar" max="100" value="0"></progress>
-
-        <p id="memory">Loading...</p>
-    </div>
-
-    <div class="card">
-        <h2>Disk Usage</h2>
-
-        <progress id="diskBar" max="100" value="0"></progress>
-
-        <p id="disk">Loading...</p>
-    </div>
-
-    <h3 id="time"></h3>
+<p id="cpu">0%</p>
 
 </div>
 
-<script>
+<div class="card">
 
-async function loadData(){
+<h2>Memory Usage</h2>
 
-    const response = await fetch("/api/system-health");
+<progress id="memoryBar" max="100" value="0"></progress>
 
-    const data = await response.json();
+<p id="memory">0%</p>
 
-    document.getElementById("cpu").innerHTML = data.cpu + "%";
-    document.getElementById("memory").innerHTML = data.memory + "%";
-    document.getElementById("disk").innerHTML = data.disk + "%";
+</div>
 
-    document.getElementById("cpuBar").value = data.cpu;
-    document.getElementById("memoryBar").value = data.memory;
-    document.getElementById("diskBar").value = data.disk;
+<div class="card">
 
-    document.getElementById("time").innerHTML =
-    "Last Updated : " + new Date().toLocaleTimeString();
+<h2>Disk Usage</h2>
 
-}
+<progress id="diskBar" max="100" value="0"></progress>
 
-loadData();
+<p id="disk">0%</p>
 
-setInterval(loadData,3000);
+</div>
 
-</script>
+<h3 id="time"></h3>
+
+<br>
+
+<a href="/history">📊 View History</a>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
 
 </body>
 

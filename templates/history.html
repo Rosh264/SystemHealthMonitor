@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <title>System Health History</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>📊 System Health History</h1>
+
+<table>
+
+<tr>
+
+<th>Time</th>
+<th>CPU</th>
+<th>Memory</th>
+<th>Disk</th>
+
+</tr>
+
+{% for log in logs %}
+
+<tr>
+
+<td>{{ log.time }}</td>
+<td>{{ log.cpu }}%</td>
+<td>{{ log.memory }}%</td>
+<td>{{ log.disk }}%</td>
+
+</tr>
+
+{% endfor %}
+
+</table>
+
+<br>
+
+<a href="/">⬅ Back to Dashboard</a>
+
+</div>
+
+</body>
+
+</html>
