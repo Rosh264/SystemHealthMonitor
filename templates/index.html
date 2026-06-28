@@ -1,13 +1,14 @@
 <!DOCTYPE html>
-
 <html>
 
 <head>
 
-<title>System Health Monitor</title>
+    <title>Cloud-Based System Health Monitor</title>
 
-<link rel="stylesheet"
-href="{{ url_for('static',filename='style.css') }}">
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
 
 </head>
 
@@ -15,43 +16,60 @@ href="{{ url_for('static',filename='style.css') }}">
 
 <div class="container">
 
-<h1>🖥️ System Health Monitor</h1>
+<h1>🖥 Cloud-Based System Health Monitor</h1>
 
 <div id="alertBox"></div>
+
+<div class="info-card">
+
+<h2>System Information</h2>
+
+<p><b>Hostname :</b> <span id="hostname"></span></p>
+
+<p><b>User :</b> <span id="user"></span></p>
+
+<p><b>Operating System :</b> <span id="os"></span></p>
+
+<p><b>Python :</b> <span id="python"></span></p>
+
+<p><b>CPU Cores :</b> <span id="cpu_count"></span></p>
+
+<p><b>Boot Time :</b> <span id="uptime"></span></p>
+
+</div>
+
 
 <div class="card">
 
 <h2>CPU Usage</h2>
 
-<progress id="cpuBar" max="100" value="0"></progress>
+<p id="cpu"></p>
 
-<p id="cpu">0%</p>
+<canvas id="cpuChart"></canvas>
 
 </div>
+
 
 <div class="card">
 
 <h2>Memory Usage</h2>
 
-<progress id="memoryBar" max="100" value="0"></progress>
+<p id="memory"></p>
 
-<p id="memory">0%</p>
+<canvas id="memoryChart"></canvas>
 
 </div>
+
 
 <div class="card">
 
 <h2>Disk Usage</h2>
 
-<progress id="diskBar" max="100" value="0"></progress>
+<p id="disk"></p>
 
-<p id="disk">0%</p>
+<canvas id="diskChart"></canvas>
 
 </div>
-
-<h3 id="time"></h3>
-
-<br>
 
 <a href="/history">📊 View History</a>
 

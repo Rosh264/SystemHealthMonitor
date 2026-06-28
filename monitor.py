@@ -1,12 +1,28 @@
 import psutil
+import platform
+import socket
 
 
 def get_system_health():
 
-    cpu = psutil.cpu_percent(interval=1)
+    return {
 
-    memory = psutil.virtual_memory().percent
+        "cpu": psutil.cpu_percent(),
 
-    disk = psutil.disk_usage("/").percent
+        "memory": psutil.virtual_memory().percent,
 
-    return cpu, memory, disk
+        "disk": psutil.disk_usage("/").percent,
+
+        "hostname": socket.gethostname(),
+
+        "user": platform.node(),
+
+        "os": platform.system() + " " + platform.release(),
+
+        "python": platform.python_version(),
+
+        "cpu_count": psutil.cpu_count(),
+
+        "boot_time": psutil.boot_time()
+
+    }
