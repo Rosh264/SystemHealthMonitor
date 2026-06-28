@@ -1,53 +1,51 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-
-    <title>System Health History</title>
-
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='style.css') }}">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>History & Alerts | CloudMonitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
 </head>
-
 <body>
+    <nav class="navbar">
+        <div class="logo">☁️ CloudMonitor V2</div>
+        <div class="nav-links">
+            <a href="/">Dashboard</a>
+            <a href="/history" class="active">History</a>
+        </div>
+    </nav>
 
-<div class="container">
+    <main class="dashboard-container">
+        <header class="section-header">
+            <h2>Recent Alerts</h2>
+        </header>
+        <div class="stat-card" style="margin-bottom: 2rem;">
+            <div id="alerts-container" style="max-height: 200px; overflow-y: auto;">
+                <p class="text-muted">Loading alerts...</p>
+            </div>
+        </div>
 
-<h1>📊 System Health History</h1>
+        <header class="section-header">
+            <h2>System Telemetry Logs (Max 1000)</h2>
+        </header>
+        <div class="stat-card" style="overflow-x: auto;">
+            <table style="width: 100%; border-collapse: collapse; text-align: left;">
+                <thead>
+                    <tr style="border-bottom: 2px solid var(--border-color);">
+                        <th style="padding: 1rem;">Timestamp</th>
+                        <th style="padding: 1rem;">Device ID</th>
+                        <th style="padding: 1rem;">CPU %</th>
+                        <th style="padding: 1rem;">RAM %</th>
+                        <th style="padding: 1rem;">Disk %</th>
+                    </tr>
+                </thead>
+                <tbody id="history-table-body">
+                    <tr><td colspan="5" style="padding: 1rem;">Loading history...</td></tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
 
-<table>
-
-<tr>
-
-<th>Time</th>
-<th>CPU</th>
-<th>Memory</th>
-<th>Disk</th>
-
-</tr>
-
-{% for log in logs %}
-
-<tr>
-
-<td>{{ log.time }}</td>
-<td>{{ log.cpu }}%</td>
-<td>{{ log.memory }}%</td>
-<td>{{ log.disk }}%</td>
-
-</tr>
-
-{% endfor %}
-
-</table>
-
-<br>
-
-<a href="/">⬅ Back to Dashboard</a>
-
-</div>
-
+    <script src="{{ url_for('static', filename='history.js') }}"></script>
 </body>
-
 </html>

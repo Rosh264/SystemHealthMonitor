@@ -1,0 +1,247 @@
+[
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 81.7%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:48:27.003367"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 83.2%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:47:55.127609"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 86.5%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:47:39.149120"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 85.6%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:47:33.810989"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 84.3%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:46:45.592387"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 89.8%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:46:34.924550"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 80.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:46:29.558781"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 87.1%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:46:24.166182"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 83.2%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:46:13.538703"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 87.3%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:46:08.145656"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 83.6%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:45:57.512885"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 90.2%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:45:41.537756"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 93.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:45:30.941651"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 92.8%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:45:25.535804"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 89.1%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:45:04.008272"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 90.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:44:48.143381"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 91.4%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:44:32.231998"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 86.3%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:44:00.496436"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 87.7%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:44:00.466183"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 90.4%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:49.834792"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 91.0%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:44.627506"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 92.5%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:44.585254"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 89.5%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:39.293056"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 86.0%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:28.763345"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 89.6%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:28.723582"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 88.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:18.300493"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 89.1%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:43:02.609325"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 93.0%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:42:41.317769"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 84.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:42:30.941743"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "Battery",
+        "message": "Battery low: 17%",
+        "level": "warning",
+        "timestamp": "2026-06-28T11:42:09.905977"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 92.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:41:38.196481"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "Battery",
+        "message": "Battery low: 15%",
+        "level": "warning",
+        "timestamp": "2026-06-28T11:41:01.442532"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "Battery",
+        "message": "Battery low: 16%",
+        "level": "warning",
+        "timestamp": "2026-06-28T11:40:40.433579"
+    },
+    {
+        "device": "Laptop-03",
+        "type": "CPU",
+        "message": "CPU usage critical: 89.9%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:40:29.830754"
+    },
+    {
+        "device": "Laptop-02",
+        "type": "CPU",
+        "message": "CPU usage critical: 82.0%",
+        "level": "critical",
+        "timestamp": "2026-06-28T11:39:53.124009"
+    }
+]

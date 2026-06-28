@@ -1,82 +1,70 @@
 <!DOCTYPE html>
-<html>
-
+<html lang="en">
 <head>
-
-    <title>Cloud-Based System Health Monitor</title>
-
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='style.css') }}">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Distributed Cloud Monitor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-
 </head>
-
 <body>
+    <nav class="navbar">
+        <div class="logo">☁️ CloudMonitor V2</div>
+        <div class="nav-links">
+            <a href="/" class="active">Dashboard</a>
+            <a href="/history">History</a>
+        </div>
+    </nav>
 
-<div class="container">
+    <main class="dashboard-container">
+        <header class="section-header">
+            <h2>Fleet Overview</h2>
+            <span class="status-indicator">Live Updates <div class="pulsing-dot"></div></span>
+        </header>
+        
+        <section class="overview-grid">
+            <div class="stat-card">
+                <h3>Online Devices</h3>
+                <p id="global-online" class="text-blue">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Offline Devices</h3>
+                <p id="global-offline" class="text-gray">0</p>
+            </div>
+            <div class="stat-card">
+                <h3>Avg Fleet CPU</h3>
+                <p id="global-cpu">0%</p>
+            </div>
+            <div class="stat-card">
+                <h3>Avg Fleet RAM</h3>
+                <p id="global-ram">0%</p>
+            </div>
+        </section>
 
-<h1>🖥 Cloud-Based System Health Monitor</h1>
+        <header class="section-header">
+            <h2>Active Nodes</h2>
+        </header>
+        
+        <section class="device-grid" id="device-container">
+            <div class="loading-state">Waiting for telemetry data...</div>
+        </section>
 
-<div id="alertBox"></div>
+        <header class="section-header">
+            <h2>System Telemetry</h2>
+        </header>
+        
+        <section class="chart-grid">
+            <div class="chart-card">
+                <h3>CPU Usage History</h3>
+                <canvas id="cpuChart"></canvas>
+            </div>
+            <div class="chart-card">
+                <h3>RAM Usage History</h3>
+                <canvas id="ramChart"></canvas>
+            </div>
+        </section>
+    </main>
 
-<div class="info-card">
-
-<h2>System Information</h2>
-
-<p><b>Hostname :</b> <span id="hostname"></span></p>
-
-<p><b>User :</b> <span id="user"></span></p>
-
-<p><b>Operating System :</b> <span id="os"></span></p>
-
-<p><b>Python :</b> <span id="python"></span></p>
-
-<p><b>CPU Cores :</b> <span id="cpu_count"></span></p>
-
-<p><b>Boot Time :</b> <span id="uptime"></span></p>
-
-</div>
-
-
-<div class="card">
-
-<h2>CPU Usage</h2>
-
-<p id="cpu"></p>
-
-<canvas id="cpuChart"></canvas>
-
-</div>
-
-
-<div class="card">
-
-<h2>Memory Usage</h2>
-
-<p id="memory"></p>
-
-<canvas id="memoryChart"></canvas>
-
-</div>
-
-
-<div class="card">
-
-<h2>Disk Usage</h2>
-
-<p id="disk"></p>
-
-<canvas id="diskChart"></canvas>
-
-</div>
-
-<a href="/history">📊 View History</a>
-
-</div>
-
-<script src="{{ url_for('static', filename='script.js') }}"></script>
-
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
 </body>
-
 </html>

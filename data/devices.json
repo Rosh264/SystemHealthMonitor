@@ -1,0 +1,80 @@
+{
+    "Laptop-01": {
+        "device_id": "Laptop-01",
+        "hostname": "DESKTOP-J27NJLG",
+        "os": "Linux 6.18.33.2-microsoft-standard-WSL2",
+        "python_version": "3.12.3",
+        "boot_time": "2026/6/28 9:16:30",
+        "cpu": {
+            "percent": 0.0,
+            "cores": 8
+        },
+        "ram": {
+            "total": "7.62GB",
+            "used": "594.38MB",
+            "percent": 7.6
+        },
+        "disk": {
+            "total": "1006.85GB",
+            "used": "1.86GB",
+            "percent": 0.2
+        },
+        "battery": {
+            "percent": 59.18,
+            "charging": false
+        },
+        "last_seen": "2026-06-28T11:48:42.677026"
+    },
+    "Laptop-02": {
+        "device_id": "Laptop-02",
+        "hostname": "Laptop-02-Simulated",
+        "os": "Ubuntu 22.04.3 LTS",
+        "python_version": "3.12.0",
+        "boot_time": "2024/01/01 08:00:00",
+        "cpu": {
+            "percent": 72.4,
+            "cores": 4
+        },
+        "ram": {
+            "total": "16.00GB",
+            "used": "5.12GB",
+            "percent": 32.3
+        },
+        "disk": {
+            "total": "512.00GB",
+            "used": "102.24GB",
+            "percent": 70.6
+        },
+        "battery": {
+            "percent": 84,
+            "charging": false
+        },
+        "last_seen": "2026-06-28T11:48:42.731020"
+    },
+    "Laptop-03": {
+        "device_id": "Laptop-03",
+        "hostname": "Laptop-03-Simulated",
+        "os": "Ubuntu 22.04.3 LTS",
+        "python_version": "3.12.0",
+        "boot_time": "2024/01/01 08:00:00",
+        "cpu": {
+            "percent": 37.2,
+            "cores": 8
+        },
+        "ram": {
+            "total": "16.00GB",
+            "used": "4.93GB",
+            "percent": 66.3
+        },
+        "disk": {
+            "total": "512.00GB",
+            "used": "257.93GB",
+            "percent": 72.8
+        },
+        "battery": {
+            "percent": 74,
+            "charging": true
+        },
+        "last_seen": "2026-06-28T11:48:42.786973"
+    }
+}
